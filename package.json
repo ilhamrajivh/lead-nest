@@ -1,0 +1,1 @@
+{"description":"Lead Nest — CRM Lead Cleaning & Deduplication","engines":{"node":">=22.5"},"license":"MIT","name":"leadnest","scripts":{"start":"node src/server.js","test":"node test/test.js"},"version":"1.0.0"}
